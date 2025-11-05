@@ -13,4 +13,3 @@ clean:
 	rm -f $(OBJS) $(TARGET)
 
 run:
-	./$(TARGET)
